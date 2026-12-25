@@ -1,0 +1,13 @@
+# Files and directories ignored by Git.
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.sqlite3
+staticfiles/
+*.log
+.wifi-monitor-state.json
+.wifi-monitor-state.json.tmp
